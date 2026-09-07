@@ -48,7 +48,7 @@ Desarrollar un sistema web para gestionar ventas, inventario y clientes del nego
 | Frontend | HTML, CSS, JavaScript, React |
 | Backend | Node.js |
 | Base de Datos | MySQL |
-| Sistema Operativo | Linux |
+| Sistema Operativo | Windows |
 | Servidor | Apache |
 | Cloud | Google Cloud |
 | Control de Versiones | Git y GitHub |
@@ -119,9 +119,6 @@ Desarrollar un sistema web para gestionar ventas, inventario y clientes del nego
 ---
 
 ## Base de Datos
-
-### Diagrama ER
-[Ver diagrama en LucidChart](https://lucid.app/lucidchart/0c5b889a-d9bd-44b2-9be5-1f4d0e780430/edit?page=0_0&invitationId=inv_cae7cf39-9140-4a89-9a65-eca74367306f#)
 
 ### Tablas Principales
 - **Cliente**: número_documento, nombre_completo, teléfono, dirección, correo
